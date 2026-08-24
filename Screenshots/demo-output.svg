@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <rect width="960" height="600" fill="#0d1117"/>
+  <rect x="0" y="0" width="960" height="34" fill="#161b22"/>
+  <circle cx="22" cy="17" r="6" fill="#ff5f57"/><circle cx="42" cy="17" r="6" fill="#febc2e"/><circle cx="62" cy="17" r="6" fill="#28c840"/>
+  <text x="88" y="22" fill="#8b949e" font-size="12">swift run LabelReturnDemo &#8212; real output</text>
+
+  <text x="24" y="62" fill="#d2a8ff" font-size="13" font-weight="600">B. The same population, read at eight different cutoffs</text>
+  <text x="24" y="86" fill="#8b949e" font-size="11">24 policy turns at p&#160;=&#160;1.00, 8 explored refusals at p&#160;=&#160;0.25. Losses verify in 9&#8211;12 ticks, clean answers in 2&#8211;4.</text>
+
+  <text x="24" y="118" fill="#484f58" font-size="11.5">cutoff&#160;&#160;back&#160;&#160;out&#160;&#160;&#160;floor&#160;&#160;&#160;ceiling&#160;&#160;&#160;width&#160;&#160;&#160;&#160;point&#160;&#160;&#160;&#160;&#160;diagnosis&#160;&#160;&#160;&#160;verdict</text>
+  <text x="24" y="140" fill="#8b949e" font-size="11.5">t1&#160;&#160;&#160;&#160;&#160;0&#160;&#160;&#160;&#160;&#160;32&#160;&#160;&#160;&#160;0.0000&#160;&#160;1.0000&#160;&#160;&#160;&#160;1.0000&#160;&#160;&#160;withheld&#160;&#160;incomplete&#160;&#160;&#160;undetermined</text>
+  <text x="24" y="160" fill="#8b949e" font-size="11.5">t2&#160;&#160;&#160;&#160;&#160;10&#160;&#160;&#160;&#160;22&#160;&#160;&#160;&#160;0.0000&#160;&#160;0.6607&#160;&#160;&#160;&#160;0.6607&#160;&#160;&#160;0.0000&#160;&#160;&#160;&#160;incomplete&#160;&#160;&#160;undetermined</text>
+  <text x="24" y="180" fill="#8b949e" font-size="11.5">t3&#160;&#160;&#160;&#160;&#160;17&#160;&#160;&#160;&#160;15&#160;&#160;&#160;&#160;0.0000&#160;&#160;0.5357&#160;&#160;&#160;&#160;0.5357&#160;&#160;&#160;withheld&#160;&#160;selective&#160;&#160;&#160;&#160;undetermined</text>
+  <text x="24" y="200" fill="#8b949e" font-size="11.5">t4&#160;&#160;&#160;&#160;&#160;26&#160;&#160;&#160;&#160;6&#160;&#160;&#160;&#160;&#160;0.0000&#160;&#160;0.2679&#160;&#160;&#160;&#160;0.2679&#160;&#160;&#160;withheld&#160;&#160;selective&#160;&#160;&#160;&#160;undetermined</text>
+  <text x="24" y="220" fill="#f0883e" font-size="11.5">t6&#160;&#160;&#160;&#160;&#160;26&#160;&#160;&#160;&#160;6&#160;&#160;&#160;&#160;&#160;0.0000&#160;&#160;0.2679&#160;&#160;&#160;&#160;0.2679&#160;&#160;&#160;withheld&#160;&#160;selective&#160;&#160;&#160;&#160;undetermined</text>
+  <text x="24" y="240" fill="#8b949e" font-size="11.5">t9&#160;&#160;&#160;&#160;&#160;27&#160;&#160;&#160;&#160;5&#160;&#160;&#160;&#160;&#160;0.0714&#160;&#160;0.2679&#160;&#160;&#160;&#160;0.1964&#160;&#160;&#160;0.0889&#160;&#160;&#160;&#160;incomplete&#160;&#160;&#160;undetermined</text>
+  <text x="24" y="260" fill="#8b949e" font-size="11.5">t10&#160;&#160;&#160;&#160;28&#160;&#160;&#160;&#160;4&#160;&#160;&#160;&#160;&#160;0.1429&#160;&#160;0.2679&#160;&#160;&#160;&#160;0.1250&#160;&#160;&#160;0.1633&#160;&#160;&#160;&#160;incomplete&#160;&#160;&#160;undetermined</text>
+  <text x="24" y="280" fill="#7ee787" font-size="11.5">t12&#160;&#160;&#160;&#160;32&#160;&#160;&#160;&#160;0&#160;&#160;&#160;&#160;&#160;0.2679&#160;&#160;0.2679&#160;&#160;&#160;&#160;0.0000&#160;&#160;&#160;0.2679&#160;&#160;&#160;&#160;complete&#160;&#160;&#160;&#160;&#160;withdrawn</text>
+
+  <rect x="24" y="300" width="912" height="72" rx="6" fill="#161b22" stroke="#30363d"/>
+  <text x="40" y="324" fill="#f0883e" font-size="12">At t6, with 26 of 32 labels back, the floor still reads 0.0000 against a truth of 0.2679.</text>
+  <text x="40" y="346" fill="#8b949e" font-size="11.5">The point estimate is not the safer number: at t2 it reads 0.0000 and is offered, not withheld.</text>
+  <text x="40" y="366" fill="#8b949e" font-size="11.5">The selectivity here is by outcome &#8212; the one thing you cannot stratify on.</text>
+
+  <text x="24" y="406" fill="#d2a8ff" font-size="13" font-weight="600">D. A real channel&#8217;s spend, audited by depth</text>
+  <text x="24" y="430" fill="#8b949e" font-size="11.5">channel considered 40, admitted 17, spent $0.0443 of $0.3000</text>
+  <text x="24" y="452" fill="#8b949e" font-size="11.5">pooled return rate: 64.71%</text>
+  <text x="44" y="472" fill="#7ee787" font-size="11.5">depth0(0.0000, 0.0800]&#160;&#8594;&#160;100.00%</text>
+  <text x="44" y="492" fill="#7ee787" font-size="11.5">depth1(0.0800, 0.1600]&#160;&#8594;&#160;100.00%</text>
+  <text x="44" y="512" fill="#f85149" font-size="11.5">depth2(0.1600, &#8734;)&#160;&#160;&#160;&#160;&#160;&#8594;&#160;&#160;&#160;0.00%</text>
+  <text x="24" y="536" fill="#8b949e" font-size="11.5">diagnosis: selective &#8212; depth2(0.1600, &#8734;) returns 0.00% against 64.71% pooled</text>
+  <text x="24" y="556" fill="#8b949e" font-size="11.5">reading:&#160;&#160;&#160;[0.2941, 0.6471] width 0.3529, point withheld, ESS 11.00</text>
+  <text x="24" y="578" fill="#d2a8ff" font-size="11.5">The deep band is the expensive half &#8212; the only reason the region was widened &#8212; and it has returned nothing.</text>
+</svg>

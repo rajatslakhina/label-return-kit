@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+  <rect width="900" height="600" fill="#0d1117"/>
+  <defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#484f58"/></marker></defs>
+  <text x="30" y="42" fill="#e6edf3" font-size="21" font-weight="600">LabelReturnKit</text>
+  <text x="30" y="66" fill="#8b949e" font-size="13">A risk figure is a property of how long you waited, not of the system it describes.</text>
+
+  <rect x="30" y="92" width="250" height="104" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="46" y="116" fill="#79c0ff" font-size="13" font-weight="600">PendingAdmission</text>
+  <text x="46" y="138" fill="#8b949e" font-size="11">admission probability &#8594; weight</text>
+  <text x="46" y="156" fill="#8b949e" font-size="11">region &#8594; checkable returns</text>
+  <text x="46" y="174" fill="#8b949e" font-size="11">gate fingerprint &#8594; refusable label</text>
+  <text x="46" y="190" fill="#f85149" font-size="10.5">none is reconstructable later</text>
+
+  <path d="M280 144 L 330 144" stroke="#484f58" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="330" y="92" width="270" height="104" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="346" y="116" fill="#79c0ff" font-size="13" font-weight="600">ReturnedLabel</text>
+  <text x="346" y="138" fill="#8b949e" font-size="11">arrives later, out of order, or never</text>
+  <text x="346" y="158" fill="#8b949e" font-size="11">two-valued on purpose</text>
+  <text x="346" y="178" fill="#8b949e" font-size="11">carries the rule it believes it labels</text>
+
+  <rect x="30" y="220" width="570" height="150" rx="8" fill="#161b22" stroke="#1f6feb" stroke-width="1.5"/>
+  <text x="46" y="246" fill="#79c0ff" font-size="14" font-weight="600">actor ReturnLedger</text>
+  <text x="46" y="266" fill="#8b949e" font-size="11">four labels an id-matching ledger would have taken</text>
+  <text x="46" y="294" fill="#f85149" font-size="11">unmatched</text>
+  <text x="210" y="294" fill="#8b949e" font-size="11">no admission on file &#8212; somebody else&#8217;s evidence</text>
+  <text x="46" y="316" fill="#f85149" font-size="11">duplicate</text>
+  <text x="210" y="316" fill="#8b949e" font-size="11">the first label stands; a retry is not a correction</text>
+  <text x="46" y="338" fill="#f85149" font-size="11">staleGate</text>
+  <text x="210" y="338" fill="#8b949e" font-size="11">labels a threshold that has since moved</text>
+  <text x="46" y="360" fill="#f85149" font-size="11">notAfterAdmission</text>
+  <text x="210" y="360" fill="#8b949e" font-size="11">dated at or before the request &#8212; a clock fault</text>
+
+  <rect x="630" y="220" width="240" height="150" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="646" y="246" fill="#79c0ff" font-size="13" font-weight="600">LedgerSnapshot</text>
+  <text x="646" y="268" fill="#8b949e" font-size="11">taken as of a tick</text>
+  <text x="646" y="288" fill="#8b949e" font-size="11">nothing in it from the future</text>
+  <text x="646" y="312" fill="#7ee787" font-size="11">returnedWeight</text>
+  <text x="646" y="332" fill="#7ee787" font-size="11">pendingWeight &#8212; the hole</text>
+  <text x="646" y="356" fill="#8b949e" font-size="11">returnRate(in: region)</text>
+
+  <path d="M315 370 L 315 400" stroke="#484f58" stroke-width="1.5" marker-end="url(#a)"/>
+  <path d="M750 370 L 750 400" stroke="#484f58" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <rect x="30" y="400" width="410" height="170" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="46" y="426" fill="#79c0ff" font-size="13" font-weight="600">CorrectedRisk</text>
+  <text x="46" y="450" fill="#f0883e" font-size="11.5">lower &#8801; closing the books right now</text>
+  <text x="46" y="470" fill="#8b949e" font-size="11">the most optimistic number the evidence allows</text>
+  <text x="46" y="494" fill="#8b949e" font-size="11.5">upper &#8212; every outstanding label comes back bad</text>
+  <text x="46" y="518" fill="#8b949e" font-size="11.5">pointEstimate &#8212; nil when returns are selective</text>
+  <text x="46" y="542" fill="#8b949e" font-size="11.5">effectiveSampleSize &#8212; Kish, over weights</text>
+  <text x="46" y="562" fill="#8b949e" font-size="10.5">empty ledger &#8594; nil, never [0, 0]</text>
+
+  <rect x="470" y="400" width="400" height="170" rx="8" fill="#161b22" stroke="#30363d"/>
+  <text x="486" y="426" fill="#79c0ff" font-size="13" font-weight="600">ReauditVerdict &#183; WaitCurve</text>
+  <text x="486" y="450" fill="#7ee787" font-size="11.5">holds</text>
+  <text x="600" y="450" fill="#8b949e" font-size="11">ceiling is under budget</text>
+  <text x="486" y="472" fill="#f85149" font-size="11.5">withdrawn</text>
+  <text x="600" y="472" fill="#8b949e" font-size="11">floor already exceeds it</text>
+  <text x="486" y="494" fill="#f0883e" font-size="11.5">undetermined</text>
+  <text x="600" y="494" fill="#8b949e" font-size="11">budget sits inside &#8212; nobody knows</text>
+  <text x="486" y="522" fill="#8b949e" font-size="11.5">WaitCurve reads the same ledger at N cutoffs</text>
+  <text x="486" y="544" fill="#8b949e" font-size="11.5">narrowsMonotonically &#8212; false while still admitting</text>
+  <text x="486" y="564" fill="#d2a8ff" font-size="10.5">a channel that never stops exploring never converges</text>
+</svg>
